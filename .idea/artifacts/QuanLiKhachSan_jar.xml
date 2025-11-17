@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="QuanLiKhachSan:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/QuanLiKhachSan_jar</output-path>
+    <root id="archive" name="QuanLiKhachSan.jar">
+      <element id="module-output" name="QuanLiKhachSan" />
+    </root>
+  </artifact>
+</component>
